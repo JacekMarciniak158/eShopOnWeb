@@ -9,7 +9,7 @@ env:
   LOCATION: Poland Central
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: da4b4d4f-91b5-40ca-b820-1237688088c4
-  WEBAPP-NAME: eshoponweb-webapp-Jacek158GutHubWebApp
+  WEBAPP-NAME: eshoponweb-webapp-Jacek158GitHubWebApp
 
 jobs:
   #Build, test and publish .net web project in repository
